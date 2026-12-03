@@ -1,6 +1,6 @@
 def run():
     input_data = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\9\\9.txt", "r") as input_file:
+    with open("9/9.txt", "r") as input_file:
         input_data = input_file.readline().strip()
     
     blocks_input = []

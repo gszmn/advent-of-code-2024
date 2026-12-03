@@ -155,7 +155,7 @@ def get_sides_number(region_map):
 
 def run():
     garden_map = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\12\\12.txt", "r") as input_file:
+    with open("12/12.txt", "r") as input_file:
         garden_map = [line.strip() for line in input_file.readlines()]
 
     regions = []

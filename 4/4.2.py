@@ -1,6 +1,6 @@
 def run():
     input_data = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\4\\4.txt", "r") as input_file:
+    with open("4/4.txt", "r") as input_file:
         input_data = [line.strip() for line in input_file.readlines()]
     
     total_num = 0

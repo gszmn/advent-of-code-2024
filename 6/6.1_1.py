@@ -2,7 +2,7 @@ import os
 
 def run():
     a = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\6\\6.txt") as input_file:
+    with open("6/6.txt") as input_file:
         a = [[c for c in line.strip()] for line in input_file.readlines()]
     
     row = col = 0

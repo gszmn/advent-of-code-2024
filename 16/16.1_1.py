@@ -115,7 +115,7 @@ def check_field(curr_index, prev_dir, checked_indexes_set, new_maze_map):
 
 
 if __name__ == "__main__":
-    with open("/home/szymon/Documents/Programowanie/advent_2024/16/16.txt", "r") as input_file:
+    with open("16.txt", "r") as input_file:
         maze_map = [line.strip() for line in input_file.readlines()]
     
     start_index = None

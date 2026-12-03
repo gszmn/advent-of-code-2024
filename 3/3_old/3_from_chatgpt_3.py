@@ -58,7 +58,7 @@ def parse_memory(memory_line):
 
 def main():
     # Read the input from the file
-    input_file_path = "D:\\Programowanie\\Advent of code\\advent-of-code-2024\\3\\day3.txt"
+    input_file_path = "3/day3.txt"
     with open(input_file_path, "r") as file:
         memory_lines = file.readlines()
 

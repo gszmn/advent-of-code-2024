@@ -1,6 +1,6 @@
 def run():
     b = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\6\\6.txt") as input_file:
+    with open("6/6.txt") as input_file:
         b = [[c for c in line.strip()] for line in input_file.readlines()]
     
     d = 0

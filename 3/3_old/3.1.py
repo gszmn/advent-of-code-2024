@@ -36,7 +36,7 @@ def check_line(line):
 
 def run():
     input_data = []
-    with open("/home/szymon/Documents/Programowanie/advent_2024/day3.txt", "r") as input_file:
+    with open("day3.txt", "r") as input_file:
         input_data = input_file.readlines()
 
     total_number = 0

@@ -44,7 +44,7 @@ def parse_instructions(line):
 
 
 def run():
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\3\\day3.txt", "r") as input_file:
+    with open("3/day3.txt", "r") as input_file:
         input_data = input_file.readlines()
 
     total_sum = 0

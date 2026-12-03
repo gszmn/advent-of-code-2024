@@ -29,10 +29,10 @@ def is_update_valid(update, rules):
 
 def run():
     rules_input = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\5\\5_rules.txt", "r") as input_file:
+    with open("5/5_rules.txt", "r") as input_file:
         rules_input = [line.strip().split("|") for line in input_file.readlines()]
     updates_input = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\5\\5_updates.txt", "r") as input_file:
+    with open("5/5_updates.txt", "r") as input_file:
         updates_input = [line.strip().split(",") for line in input_file.readlines()]
     
     rules = {}

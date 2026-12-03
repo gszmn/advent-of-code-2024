@@ -32,7 +32,7 @@ def get_antinode_indexes(node_index_1, node_index_2, max_x, max_y):
 
 def run():
     input_data = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\8\\8.txt", "r") as input_file:
+    with open("8/8.txt", "r") as input_file:
         input_data = [line.strip() for line in input_file.readlines()]
     
     max_x = len(input_data)

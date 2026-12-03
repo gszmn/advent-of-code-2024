@@ -112,7 +112,7 @@ def convert_line(line):
 
 def run():
     input_data = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\3_old\\day3.txt", "r") as input_file:
+    with open("3_old/day3.txt", "r") as input_file:
         input_data = input_file.readlines()
     
     data = [""]

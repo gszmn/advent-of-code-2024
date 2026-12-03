@@ -12,7 +12,7 @@ def calculate(equation):
 
 def run():
     input_data = []
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\7\\7.txt", "r") as input_file:
+    with open("7/7.txt", "r") as input_file:
         input_data = [[element.strip() for element in line.split(":")] for line in input_file.readlines()]
     
     for line in input_data:

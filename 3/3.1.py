@@ -1,7 +1,7 @@
 
 
 def run():
-    with open("D:\\Programowanie\\Advent of code\\advent-of-code-2024\\3\\3.txt") as input_file:
+    with open("3/3.txt") as input_file:
         input_data = [line.strip() for line in input_file.readlines()]
     
     data = [[(element.split(")")[0]).split(",") for element in line.split("mul(")] for line in input_data]
